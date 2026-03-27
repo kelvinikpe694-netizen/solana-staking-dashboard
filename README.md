@@ -1,5 +1,5 @@
-# Solana Staking Health Dashboard
-
+# SolCensorship EduDashboard
+**Focus:** Visualizing validator stake concentration and censorship risk with simple education to promote Solana decentralization — especially for the Netherlands/EU community.
 A responsive dashboard for monitoring the health of Solana's staking ecosystem. This dashboard provides a comprehensive view of key metrics such as stake distribution, validator performance, and network participation.
 
 ## Live Demo
