@@ -1,4 +1,4 @@
-# Solana Staking Health Dashboard
+SolCensorship EduDashboard
 
 A responsive dashboard for monitoring the health of Solana's staking ecosystem. This dashboard provides a comprehensive view of key metrics such as stake distribution, validator performance, and network participation.
 
